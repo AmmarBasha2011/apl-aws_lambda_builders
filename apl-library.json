@@ -1,0 +1,20 @@
+{
+  "name": "aws_lambda_builders",
+  "package": "aws_lambda_builders",
+  "version": "1.0.0",
+  "title": "مكتبة aws_lambda_builders — مكتبة aws_lambda_builders للغة APL للغة APL",
+  "description": "مكتبة aws_lambda_builders للغة APL. كلمات عربية للغة APL تلف حزمة aws_lambda_builders.",
+  "entry": "aws_lambda_builders_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws_lambda_builders"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_lambda_builders"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_lambda_builders"
+}
