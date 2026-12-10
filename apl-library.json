@@ -3,7 +3,7 @@
  "package": "aws_lambda_builders",
  "version": "1.0.0",
  "title": "مكتبة aws_lambda_builders للغة APL",
- "description": "مكتبة aws_lambda_builders للغة APL. كلمات عربية للغة APL تلف حزمة aws_lambda_builders.",
+ "description": "بناء دوال AWS Lambda وتجهيز حزمها بأسماء عربية: تنفيذ خطوات البناء ومعالجة أخطائها.",
  "entry": "aws_lambda_builders_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
